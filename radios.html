@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href=".//css/style.css">
+    <title>NourEldeen</title>
+</head>
+
+<style>
+    @keyframes page-in {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .page-out {
+        animation: page-out 300ms ease forwards !important;
+    }
+
+    @keyframes page-out {
+        to {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+    }
+</style>
+
+
+<body style="opacity: 0; transform: translateY(10px); animation: page-in 400ms ease forwards;">
+
+    <div data-aos="fade-up"
+        style=" margin-top: 20px; display: flex; justify-content: center; align-items: center; margin-block: 40px;"
+        class="container">
+        <h1
+            style=" font-size: 70px; color: white; text-align: center; border-radius: 10px; border-bottom: 1px solid rgba(255, 255, 255, 0.326) ; text-shadow: 1px 1px 10px rgb(0, 123, 255); font-weight: bold; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+            Library</h1>
+    </div>
+
+
+    <div class="header"
+        style=" display: flex; justify-content: space-between; text-align: left; width: 80%; margin: auto; margin-block: 40px;">
+        <a href="index.html"
+            style=" display: flex; justify-content: center; align-items: center; cursor: pointer; font-size: 18px; color: white ; font-weight: bold;">
+            <span style="margin-inline: 5px;"><i class="fa-solid fa-angles-left fa-xl"
+                    style="color: #ffffff;"></i></span>
+            Back To Home Page
+        </a>
+
+        <div>
+            <h1 style="margin: 0; border: 2px dashed rgba(255, 255, 255, 0.492); border-radius: 10px; padding: 10px;">
+                Toggles</h1>
+        </div>
+
+        <div class="libr" style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;">
+            <a style=" height: 30px; padding: 5px; border-block: 1px solid white; border-radius: 10px; font-size: 18px; color: white; text-decoration: none;"
+                href="library.html">Buttons</a>
+            <a style=" height: 30px; padding: 5px; border-block: 1px solid white; border-radius: 10px; font-size: 18px; color: white; text-decoration: none;"
+                href="radios.html">Toggles</a>
+            <a style=" height: 30px; padding: 5px; border-block: 1px solid white; border-radius: 10px; font-size: 18px; color: white; text-decoration: none;"
+                href="loaders.html">loaders</a>
+            <a style=" height: 30px; padding: 5px; border-block: 1px solid white; border-radius: 10px; font-size: 18px; color: white; text-decoration: none;"
+                href="inputs.html">Inputs</a>
+        </div>
+
+    </div>
+
+
+
+
+    <div class="container"
+        style=" align-items: center; justify-content: center; flex-wrap: wrap; display: flex; gap: 30px; margin-bottom: 70px;">
+
+        <div data-aos="fade-up"
+            style="height: 80px; text-align: center;  width: 220px;  padding: 40px; padding-block: 100px; background-color: rgba(0, 140, 255, 0.284); box-shadow: 1px 1px 30px rgba(0, 119, 255, 0.3) ; border-radius: 15px;"
+            class="col-12 col-md-4 col-lg-3 mb-5">
+
+            <div class="switch1">
+                <input id="toggle" type="checkbox" />
+                <label class="toggle" for="toggle">
+                    <i></i>
+                </label>
+            </div>
+
+
+
+            <div style="display: flex; justify-content: space-between;">
+                <div class="text-center" style="display: flex; gap: 10px; margin-top: 100px;">
+                    <i class="fa-brands fa-facebook-f fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-whatsapp fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-tiktok fa-xl" style="color: #ffffff;"></i>
+                </div>
+                <div style="margin-top: 75px;">
+                    <p style="font-size: 14px; color: rgba(255, 255, 255, 0.589);">@NourEldeen</p>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-up"
+            style=" text-align: center; width: 220px; height: 80px; padding: 40px; padding-block: 100px; background-color: rgba(0, 140, 255, 0.284); box-shadow: 1px 1px 30px rgba(0, 119, 255, 0.3) ; border-radius: 15px;"
+            class="col-12 col-md-4 col-lg-3 mb-5">
+
+            <label>
+                <input class="switch2" type="checkbox">
+                <div style="margin: auto;" class="toggle-slot">
+                    <div class="sun-icon-wrapper">
+                        <div class="iconify sun-icon" data-icon="feather-sun" data-inline="false"></div>
+                    </div>
+                    <div class="toggle-button"></div>
+                    <div class="moon-icon-wrapper">
+                        <div class="iconify moon-icon" data-icon="feather-moon" data-inline="false"></div>
+                    </div>
+                </div>
+            </label>
+
+
+            <div style="display: flex; justify-content: space-between;">
+                <div class="text-center" style="display: flex; gap: 10px; margin-top: 105px;">
+                    <i class="fa-brands fa-facebook-f fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-whatsapp fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-tiktok fa-xl" style="color: #ffffff;"></i>
+                </div>
+                <div style="margin-top: 80px;">
+                    <p style="font-size: 14px; color: rgba(255, 255, 255, 0.589);">@NourEldeen</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div data-aos="fade-up"
+            style=" text-align: center; height: 80px; width: 220px;  padding: 40px; padding-block: 100px; background-color: rgba(0, 140, 255, 0.284); box-shadow: 1px 1px 30px rgba(0, 119, 255, 0.3) ; border-radius: 15px;"
+            class="col-12 col-md-4 col-lg-3 mb-5">
+
+            <div class="swtch3">
+                <input type="checkbox" name="checkbox" id="checkbox" />
+                <label for="checkbox" class="switch3"> </label>
+            </div>
+
+            <div style="display: flex; justify-content: space-between;">
+                <div class="text-center" style="display: flex; gap: 10px; margin-top: 105px;">
+                    <i class="fa-brands fa-facebook-f fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-whatsapp fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-tiktok fa-xl" style="color: #ffffff;"></i>
+                </div>
+                <div style="margin-top: 80px;">
+                    <p style="font-size: 14px; color: rgba(255, 255, 255, 0.589);">@NourEldeen</p>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-up"
+            style=" text-align: center; height: 80px; width: 220px;  padding: 40px; padding-block: 100px; background-color: rgba(0, 140, 255, 0.284); box-shadow: 1px 1px 30px rgba(0, 119, 255, 0.3) ; border-radius: 15px;"
+            class="col-12 col-md-4 col-lg-3 mb-5">
+
+            <label class="switch4" for="switch">
+                <div class="switch-outer">
+                    <input id="switch" type="checkbox">
+                    <div class="button">
+                        <span class="button-toggle"></span>
+                        <span class="button-indicator"></span>
+                    </div>
+                </div>
+            </label>
+
+
+            <div style="display: flex; justify-content: space-between;">
+                <div class="text-center" style="display: flex; gap: 10px; margin-top: 95px;">
+                    <i class="fa-brands fa-facebook-f fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-whatsapp fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-tiktok fa-xl" style="color: #ffffff;"></i>
+                </div>
+                <div style="margin-top: 70px;">
+                    <p style="font-size: 14px; color: rgba(255, 255, 255, 0.589);">@NourEldeen</p>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-up"
+            style=" text-align: center; height: 80px; width: 220px; padding: 40px; padding-block: 100px; background-color: rgba(0, 140, 255, 0.284); box-shadow: 1px 1px 30px rgba(0, 119, 255, 0.3) ; border-radius: 15px;"
+            class="col-12 col-md-4 col-lg-3 mb-5">
+
+            <div class="swtch5">
+                <input class="toggle-inputt" id="togglee" name="toggle" type="checkbox" />
+                <label class="toggle-labell" for="togglee">
+                    <div class="cont-label-playy">
+                        <span class="label-playy"></span>
+                    </div>
+                </label>
+            </div>
+
+
+
+            <div style="display: flex; justify-content: space-between;">
+                <div class="text-center" style="display: flex; gap: 10px; margin-top: 100px;">
+                    <i class="fa-brands fa-facebook-f fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-whatsapp fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-tiktok fa-xl" style="color: #ffffff;"></i>
+                </div>
+                <div style="margin-top: 75px;">
+                    <p style="font-size: 14px; color: rgba(255, 255, 255, 0.589);">@NourEldeen</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div data-aos="fade-up"
+            style=" text-align: center; height: 80px; width: 220px; padding: 40px; padding-block: 100px; background-color: rgba(0, 140, 255, 0.284); box-shadow: 1px 1px 30px rgba(0, 119, 255, 0.3) ; border-radius: 15px;"
+            class="col-12 col-md-4 col-lg-3 mb-5">
+
+            <input id="checkbbox" type="checkbox" />
+            <label class="swtch7" for="checkbbox">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="slider">
+                    <path
+                        d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32V256c0 17.7 14.3 32 32 32s32-14.3 32-32V32zM143.5 120.6c13.6-11.3 15.4-31.5 4.1-45.1s-31.5-15.4-45.1-4.1C49.7 115.4 16 181.8 16 256c0 132.5 107.5 240 240 240s240-107.5 240-240c0-74.2-33.8-140.6-86.6-184.6c-13.6-11.3-33.8-9.4-45.1 4.1s-9.4 33.8 4.1 45.1c38.9 32.3 63.5 81 63.5 135.4c0 97.2-78.8 176-176 176s-176-78.8-176-176c0-54.4 24.7-103.1 63.5-135.4z">
+                    </path>
+                </svg>
+            </label>
+
+
+
+            <div style="display: flex; justify-content: space-between;">
+                <div class="text-center" style="display: flex; gap: 10px; margin-top: 70px;">
+                    <i class="fa-brands fa-facebook-f fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-whatsapp fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-tiktok fa-xl" style="color: #ffffff;"></i>
+                </div>
+                <div style="margin-top: 45px;">
+                    <p style="font-size: 14px; color: rgba(255, 255, 255, 0.589);">@NourEldeen</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div data-aos="fade-up"
+            style=" text-align: center; height: 80px; width: 220px; padding: 40px; padding-block: 100px; background-color: rgba(0, 140, 255, 0.284); box-shadow: 1px 1px 30px rgba(0, 119, 255, 0.3) ; border-radius: 15px;"
+            class="col-12 col-md-4 col-lg-3 mb-5">
+
+            <label class="swtch8">
+                <input type="checkbox">
+                <span class="sliderr"></span>
+            </label>
+
+
+            <div style="display: flex; justify-content: space-between;">
+                <div class="text-center" style="display: flex; gap: 10px; margin-top: 115px;">
+                    <i class="fa-brands fa-facebook-f fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-whatsapp fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-tiktok fa-xl" style="color: #ffffff;"></i>
+                </div>
+                <div style="margin-top: 90px;">
+                    <p style="font-size: 14px; color: rgba(255, 255, 255, 0.589);">@NourEldeen</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div data-aos="fade-up"
+            style=" text-align: center;  width: 220px; height: 80px; padding: 40px; padding-block: 100px; background-color: rgba(0, 140, 255, 0.284); box-shadow: 1px 1px 30px rgba(0, 119, 255, 0.3) ; border-radius: 15px;"
+            class="col-12 col-md-4 col-lg-3 mb-5">
+
+            <label class="swtch9">
+                <input type="checkbox">
+                <span class="sllider">
+                    <svg class="slider-icon" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
+                        role="presentation">
+                        <path fill="none" d="m4 16.5 8 8 16-16"></path>
+                    </svg>
+                </span>
+            </label>
+
+            <div style="display: flex; justify-content: space-between;">
+                <div class="text-center" style="display: flex; gap: 10px; margin-top: 110px;">
+                    <i class="fa-brands fa-facebook-f fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-whatsapp fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i>
+                    <i class="fa-brands fa-tiktok fa-xl" style="color: #ffffff;"></i>
+                </div>
+                <div style="margin-top: 85px;">
+                    <p style="font-size: 14px; color: rgba(255, 255, 255, 0.589);">@NourEldeen</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+
+</html>
